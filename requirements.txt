@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+scipy
+huggingface_hub
+tabulate
+pyarrow
+torch
