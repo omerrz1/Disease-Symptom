@@ -10,3 +10,6 @@ __pycache__/
 /data/
 /models/
 /artifacts/
+
+# Educational / study-guide docs (kept local only)
+/docs/

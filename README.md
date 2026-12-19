@@ -37,4 +37,3 @@ The cleaned dataset contains 131,012 training rows, 28,075 validation rows and 2
 
 ![Training and validation metrics over 26 epochs](figures/08_training_curves.png)
 
-For background on the classification methods, see the [study guide (PDF)](docs/classification_guide.pdf).
